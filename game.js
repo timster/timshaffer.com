@@ -120,6 +120,436 @@
                 "Good stuff as always!",
                 "Have a great one!"
             ]
+        },
+        {
+            name: "Cleo · Stargazer",
+            hair: "#2d2642",
+            skin: "#c68b63",
+            shirt: "#3e4b7a",
+            accessory: "beanie",
+            galleryOnly: true,
+            greetings: [
+                "Was up watching a meteor shower!",
+                "Love the new art on the walls!",
+                "Need cosmic fuel please."
+            ],
+            thanks: [
+                "Out of this world. Thank you!",
+                "Five stars—literally!",
+                "See you after the next eclipse!"
+            ]
+        },
+        {
+            name: "Marco · Sourdough Baker",
+            hair: "#5c3b28",
+            skin: "#f0c5a5",
+            shirt: "#b05a3c",
+            accessory: "cap",
+            galleryOnly: true,
+            greetings: [
+                "Been baking since 4 AM!",
+                "Your shop smells even better than mine.",
+                "Trade you a loaf later!"
+            ],
+            thanks: [
+                "Golden crust perfection in a cup!",
+                "Now I'm awake. Thanks friend!",
+                "Best cup on the block!"
+            ]
+        },
+        {
+            name: "Toby · Skater",
+            hair: "#d49b4b",
+            skin: "#e8be9e",
+            shirt: "#4c7d63",
+            accessory: "headphones",
+            galleryOnly: true,
+            greetings: [
+                "Just landed a kickflip out front!",
+                "Sick gallery wall! What's up!",
+                "Need something tasty before the park."
+            ],
+            thanks: [
+                "Yo, this slaps! Thanks!",
+                "Certified banger. Catch ya!",
+                "10/10 vibes, see ya around!"
+            ]
+        },
+        {
+            name: "Jules · Crossword Champ",
+            hair: "#7a7570",
+            skin: "#8d5524",
+            shirt: "#8f4d62",
+            accessory: "glasses",
+            galleryOnly: true,
+            greetings: [
+                "Stuck on 14-Across. Need brain juice.",
+                "What a charming little gallery!",
+                "Six letters for 'pure joy'—coffee!"
+            ],
+            thanks: [
+                "Aha! Just solved it—thanks!",
+                "Exquisite brew as always.",
+                "Splendid! Have a lovely day!"
+            ]
+        },
+        {
+            name: "Elena · Bookshop Owner",
+            hair: "#5a3222",
+            skin: "#f2cbb0",
+            shirt: "#7a5244",
+            hairStyle: "curly",
+            accessory: "glasses",
+            greetings: [
+                "Just unpacked three crates of sci-fi.",
+                "A good cup pairs with every chapter.",
+                "Quiet morning at the bookstore!"
+            ],
+            thanks: [
+                "A real page-turner of a drink!",
+                "Saving you a first edition. Thanks!",
+                "Pure literary bliss!"
+            ]
+        },
+        {
+            name: "Marcus · Street Photographer",
+            hair: "#1f1d1b",
+            skin: "#754626",
+            shirt: "#383d42",
+            accessory: "beanie",
+            facialHair: "beard",
+            greetings: [
+                "Chasing golden hour light out there.",
+                "Developing film all afternoon!",
+                "Snap, sip, repeat."
+            ],
+            thanks: [
+                "Picture perfect! Cheers!",
+                "Great contrast on this brew.",
+                "Catch you on the next roll!"
+            ]
+        },
+        {
+            name: "Suki · Ceramicist",
+            hair: "#1d1a21",
+            skin: "#f4d3b8",
+            shirt: "#b86b4b",
+            hairStyle: "long",
+            accessory: "bandana",
+            greetings: [
+                "Kiln's warming up—need kiln-hot fuel!",
+                "Love your mugs, by the way.",
+                "Clay on my hands, coffee on my mind."
+            ],
+            thanks: [
+                "Glazed to perfection. Thank you!",
+                "Making you a custom mug next!",
+                "So good! Back to the wheel!"
+            ]
+        },
+        {
+            name: "Hector · Postal Carrier",
+            hair: "#3d2f28",
+            skin: "#c78b62",
+            shirt: "#3b5f8a",
+            accessory: "cap",
+            facialHair: "mustache",
+            greetings: [
+                "Rain, shine, or oat milk—never late!",
+                "Halfway through the neighborhood route!",
+                "Special delivery: one caffeine craving."
+            ],
+            thanks: [
+                "First-class service as always!",
+                "Signed, sealed, delicious!",
+                "See you on the afternoon loop!"
+            ]
+        },
+        {
+            name: "Zoe · Indie Musician",
+            hair: "#2e2230",
+            skin: "#e9be9e",
+            shirt: "#5e3c58",
+            hairStyle: "long",
+            accessory: "beret",
+            greetings: [
+                "Writing a chorus about caffeine.",
+                "Soundcheck's in an hour!",
+                "Need inspiration in a cup."
+            ],
+            thanks: [
+                "Hit all the right notes!",
+                "Putting you on the guest list!",
+                "Absolute masterpiece. Thanks!"
+            ]
+        },
+        {
+            name: "Arthur · Retired Librarian",
+            hair: "#c8c4bc",
+            skin: "#f1ccb0",
+            shirt: "#52664d",
+            hairStyle: "bald",
+            accessory: "glasses",
+            facialHair: "mustache",
+            greetings: [
+                "Shhh… just kidding, I'm off duty!",
+                "Nothing beats a quiet morning cup.",
+                "Good day to you, young barista."
+            ],
+            thanks: [
+                "Simply marvelous. Much obliged!",
+                "No late fees on happiness here.",
+                "You've made an old fellow's day!"
+            ]
+        },
+        {
+            name: "Rosa · Neighborhood Florist",
+            hair: "#3a2118",
+            skin: "#cfa07a",
+            shirt: "#648a5b",
+            hairStyle: "curly",
+            accessory: "flower",
+            greetings: [
+                "Fresh sunflowers just came in!",
+                "Trading petals for caffeine today.",
+                "Smells even nicer in here than my shop!"
+            ],
+            thanks: [
+                "In full bloom now! Gracias!",
+                "Sweetest cup in town!",
+                "Have a blooming wonderful day!"
+            ]
+        },
+        {
+            name: "Kai · Tattoo Artist",
+            hair: "#1a1a1f",
+            skin: "#d8a47f",
+            shirt: "#2b2b30",
+            hairStyle: "mohawk",
+            accessory: "sunglasses",
+            greetings: [
+                "Big sleeve appointment at noon.",
+                "Steady hands start with great coffee.",
+                "Keep the good vibes pouring."
+            ],
+            thanks: [
+                "Clean lines, cleaner brew!",
+                "Respect. See you next week!",
+                "Solid gold, appreciate it!"
+            ]
+        },
+        {
+            name: "Betsy · Knitting Legend",
+            hair: "#d6d1c7",
+            skin: "#f4cfb5",
+            shirt: "#c7963e",
+            accessory: "bun",
+            glassesExtra: true,
+            greetings: [
+                "Knitting a sweater for my greyhound.",
+                "One more row after this cup!",
+                "Stay cozy, sweetheart!"
+            ],
+            thanks: [
+                "Warm as fresh wool. Thank you!",
+                "Oh, you're a gem!",
+                "Knitted with love—tastes like it too!"
+            ]
+        },
+        {
+            name: "Dante · Pizza Toss Pro",
+            hair: "#2b1d16",
+            skin: "#e3b28e",
+            shirt: "#b53c31",
+            accessory: "chef",
+            facialHair: "mustache",
+            greetings: [
+                "Dough's rising, so should I!",
+                "Best spot between lunch and dinner rush.",
+                "Need fuel for 200 pies tonight!"
+            ],
+            thanks: [
+                "Bellissimo! Magnifico!",
+                "Save room for a slice later!",
+                "Top-tier craftsmanship!"
+            ]
+        },
+        {
+            name: "Mina · Architecture Student",
+            hair: "#1c1c24",
+            skin: "#f3d1b8",
+            shirt: "#596470",
+            hairStyle: "bob",
+            accessory: "headphones",
+            greetings: [
+                "Haven't slept since my model review.",
+                "Structurally dependent on caffeine.",
+                "Love the proportions of this counter."
+            ],
+            thanks: [
+                "Load-bearing caffeine achieved!",
+                "A+ design, A+ flavor!",
+                "Back to the drafting table!"
+            ]
+        },
+        {
+            name: "Leo · Rooftop Beekeeper",
+            hair: "#7a5430",
+            skin: "#e6b896",
+            shirt: "#c49435",
+            accessory: "bucketHat",
+            greetings: [
+                "The rooftop hives are buzzing today!",
+                "Bees love flowers, I love this shop.",
+                "Sweet morning for a coffee!"
+            ],
+            thanks: [
+                "Un-bee-lievably good!",
+                "Bringing you a jar of honey soon!",
+                "Buzzing with joy. Thanks!"
+            ]
+        },
+        {
+            name: "Tessa · Roller Derby Jammer",
+            hair: "#8f3246",
+            skin: "#c68963",
+            shirt: "#9e3b68",
+            hairStyle: "curly",
+            accessory: "visor",
+            greetings: [
+                "Skated here straight from practice!",
+                "Need speed in liquid form!",
+                "Watch out—braking at the counter!"
+            ],
+            thanks: [
+                "Boom! Five points to the barista!",
+                "Turbo boost acquired!",
+                "Catch you on the track!"
+            ]
+        },
+        {
+            name: "Raj · Park Chess Regular",
+            hair: "#1e1b18",
+            skin: "#965e3a",
+            shirt: "#354a6b",
+            accessory: "scarf",
+            facialHair: "beard",
+            greetings: [
+                "Checkmated myself before breakfast.",
+                "Opening move: caffeine to E4.",
+                "Care for a quick game after rush?"
+            ],
+            thanks: [
+                "Grandmaster-level pour!",
+                "Brilliant move! Thank you!",
+                "Checkmate on sleepiness!"
+            ]
+        },
+        {
+            name: "Penny · Vintage Thrift Hunter",
+            hair: "#b86b35",
+            skin: "#f2c8aa",
+            shirt: "#b88a32",
+            hairStyle: "bob",
+            accessory: "sunglasses",
+            greetings: [
+                "Found a 1978 corduroy jacket!",
+                "Thrifting is a contact sport—fuel me!",
+                "Obsessed with the vibe in here."
+            ],
+            thanks: [
+                "Total rare find! Love it!",
+                "Mint condition cup right here!",
+                "See you at the flea market!"
+            ]
+        },
+        {
+            name: "Omar · Weather Nerd",
+            hair: "#29221d",
+            skin: "#b37952",
+            shirt: "#35787a",
+            accessory: "scarf",
+            greetings: [
+                "Barometric pressure says: drink coffee.",
+                "100% chance of good vibes today.",
+                "Checked three radars on the walk here!"
+            ],
+            thanks: [
+                "Forecast: sunny with a chance of joy!",
+                "High pressure, higher quality!",
+                "Clear skies ahead—thanks!"
+            ]
+        },
+        {
+            name: "Wanda · Neighborhood Witch",
+            hair: "#2d1b3d",
+            skin: "#edd0be",
+            shirt: "#4a2c5e",
+            hairStyle: "long",
+            accessory: "wizard",
+            greetings: [
+                "Brewing potions is exhausting work.",
+                "Your magic is almost as strong as mine.",
+                "A cozy elixir for a cozy afternoon!"
+            ],
+            thanks: [
+                "Enchanting! Simply bewitching!",
+                "Blessings on your espresso machine!",
+                "May your beans never run dry!"
+            ]
+        },
+        {
+            name: "Frankie · Line Cook",
+            hair: "#36271e",
+            skin: "#d9a27b",
+            shirt: "#383b40",
+            accessory: "bandana",
+            facialHair: "beard",
+            greetings: [
+                "Prep shift starts in twenty!",
+                "Only coffee I trust before service.",
+                "Corner! Hot behind! Just kidding—hi!"
+            ],
+            thanks: [
+                "Yes, chef! Nail-on-the-head cup!",
+                "Fire! Keep doing what you're doing!",
+                "Appreciate you, see ya tomorrow!"
+            ]
+        },
+        {
+            name: "Chloe · Podcast Host",
+            hair: "#593122",
+            skin: "#87502c",
+            shirt: "#c95b53",
+            hairStyle: "curly",
+            accessory: "headphones",
+            greetings: [
+                "Recording episode 42 right after this!",
+                "Might give Tim's a shoutout on air.",
+                "Mic check, sip check!"
+            ],
+            thanks: [
+                "Five-star review incoming!",
+                "Don't forget to like and subscribe!",
+                "Audio-ready and caffeinated!"
+            ]
+        },
+        {
+            name: "Barnaby · Friendly Ghost",
+            hair: "#d9eef7",
+            skin: "#eef9ff",
+            shirt: "#d4ecf7",
+            isGhost: true,
+            greetings: [
+                "Boo! Just kidding, I'm a regular.",
+                "Even the afterlife needs good coffee.",
+                "Floated right through the front door!"
+            ],
+            thanks: [
+                "Booo-tiful! Spirits lifted!",
+                "Hauntingly delicious. Thank you!",
+                "See you around—if you can spot me!"
+            ]
         }
     ];
 
@@ -128,14 +558,21 @@
             id: "plant",
             icon: "🪴",
             name: "Potted Monstera",
-            desc: "Brings lush café energy to the counter.",
+            desc: "Brings lush café greenery to the counter.",
             cost: 12
+        },
+        {
+            id: "chalkArt",
+            icon: "🪧",
+            name: "Chalkboard Art",
+            desc: "Gilded menu board that tracks total tips & adds +$1 on streaks of 2+.",
+            cost: 16
         },
         {
             id: "cat",
             icon: "🐈",
             name: "Shop Cat (Bean)",
-            desc: "Naps on the counter. Click Bean to pet for purrs!",
+            desc: "Naps on the counter. Pet Bean for purrs & occasional +$1 lucky tips!",
             cost: 20
         },
         {
@@ -146,11 +583,18 @@
             cost: 28
         },
         {
+            id: "fairyLights",
+            icon: "💡",
+            name: "Warm Fairy Lights",
+            desc: "Twinkling string lights across the wall (+$1 tip in Rainy or Night mode).",
+            cost: 35
+        },
+        {
             id: "goldMachine",
             icon: "✨",
             name: "Brass Espresso Machine",
-            desc: "Shines up the bar and adds +$1 to every perfect tip.",
-            cost: 40
+            desc: "Shines up the bar and adds +$1 to every perfect drink.",
+            cost: 45
         },
         {
             id: "pastry",
@@ -158,6 +602,55 @@
             name: "Pastry Dome",
             desc: "Fresh croissants & donuts (+$2 bonus on 3+ streaks).",
             cost: 55
+        },
+        {
+            id: "gallery",
+            icon: "🖼️",
+            name: "Local Art Gallery",
+            desc: "Hangs mini local prints by the sign & invites 4 new regulars!",
+            cost: 70
+        },
+        {
+            id: "vinyls",
+            icon: "🎵",
+            name: "Vinyl Wall Shelf",
+            desc: "Displays indie records & unlocks a 2nd upbeat groove on the Tape Deck!",
+            cost: 90
+        },
+        {
+            id: "singleOrigin",
+            icon: "🫘",
+            name: "Single-Origin Roast",
+            desc: "Stocks artisan bean bags on the wall (+$2 to every perfect drink).",
+            cost: 115
+        },
+        {
+            id: "bigJar",
+            icon: "🏺",
+            name: "Brass Tip Bucket",
+            desc: "Upgrades the tip jar — every 5th streak cup gives a +$5 mega-bonus!",
+            cost: 145
+        },
+        {
+            id: "dog",
+            icon: "🐕",
+            name: "Patio Pup (Biscuit)",
+            desc: "A golden pup peeks in the window! Click Biscuit for barks & +$2 tips.",
+            cost: 180
+        },
+        {
+            id: "neonSign",
+            icon: "🌈",
+            name: "Neon COFFEE Sign",
+            desc: "Mounts a glowing vintage neon sign (+$2 to every perfect drink).",
+            cost: 220
+        },
+        {
+            id: "legend",
+            icon: "👑",
+            name: "Neighborhood Legend",
+            desc: "Crowns the wall sign & doubles all 5-streak milestone bonuses!",
+            cost: 300
         }
     ];
 
@@ -179,12 +672,14 @@
     let cup = { temp: null, base: null, milk: null, finish: null };
     let currentOrder = null;
     let currentRegular = null;
+    let recentRegulars = [];
     let locked = false;
     let transitionTimers = [];
 
     function clearTransitions() {
         transitionTimers.forEach(id => clearTimeout(id));
         transitionTimers = [];
+        canSkipTransition = false;
         elCustomerWrap.classList.remove("leaving", "entering");
     }
 
@@ -198,9 +693,12 @@
 
     // Audio / Lo-fi state
     let audioCtx = null;
-    let lofiPlaying = false;
+    let lofiTrack = 0; // 0 = off, 1 = chill, 2 = groove (requires vinyls)
     let lofiTimerId = null;
     let lofiStep = 0;
+    let lastPetBonusAt = 0;
+    let lastDogBonusAt = 0;
+    let canSkipTransition = false;
 
     // DOM Elements
     const elTips = document.getElementById("tips-val");
@@ -210,8 +708,11 @@
     const elTimerVal = document.getElementById("timer-val");
     const elChalkBest = document.getElementById("chalk-highscore");
     const elShopBadge = document.getElementById("shop-badge");
+    const elShopBalance = document.getElementById("shop-balance");
+    const elShopCount = document.getElementById("shop-count");
 
     const elCustomerWrap = document.getElementById("customer-wrap");
+    const elSpeechBubble = document.getElementById("speech-bubble");
     const elCustomerName = document.getElementById("customer-name");
     const elOrderText = document.getElementById("order-text");
     const elOrderTags = document.getElementById("order-tags");
@@ -220,6 +721,7 @@
 
     const elCupLabel = document.getElementById("cup-label");
     const elCupVisual = document.getElementById("cup-visual");
+    const elTipJar = document.getElementById("tip-jar");
     const elJarCoins = document.getElementById("jar-coins");
 
     const elBtnServe = document.getElementById("btn-serve");
@@ -242,10 +744,20 @@
     const elLofiStatus = document.getElementById("lofi-status");
     const elPropPastry = document.getElementById("prop-pastry");
     const elPropPlant = document.getElementById("prop-plant");
+    const elPropLights = document.getElementById("prop-lights");
+    const elPropDog = document.getElementById("prop-dog");
+    const elPropNeon = document.getElementById("prop-neon");
+    const elPropGalleryL = document.getElementById("prop-gallery-l");
+    const elPropGalleryR = document.getElementById("prop-gallery-r");
+    const elPropLegend = document.getElementById("prop-legend");
+    const elPropChalkboard = document.getElementById("prop-chalkboard");
+    const elPropVinyls = document.getElementById("prop-vinyls");
+    const elPropBeans = document.getElementById("prop-beans");
 
     function loadState() {
         const defaults = {
             tips: 0,
+            totalTips: 0,
             served: 0,
             streak: 0,
             bestRush: 0,
@@ -328,6 +840,11 @@
         playTone(165, 0.25, "triangle", 0.05, 0.12);
     }
 
+    function sfxBark() {
+        playTone(340, 0.08, "sawtooth", 0.05, 0);
+        playTone(460, 0.09, "triangle", 0.06, 0.09);
+    }
+
     function sfxBuy() {
         playTone(440, 0.1, "triangle", 0.08, 0);
         playTone(554.37, 0.1, "triangle", 0.08, 0.07);
@@ -335,7 +852,7 @@
         playTone(880, 0.28, "triangle", 0.09, 0.22);
     }
 
-    // Chill Lo-Fi Chord Loop
+    // Chill Lo-Fi Chord Loops (Track 1: Chill, Track 2: Jazz-Hop Groove unlocked via Vinyls)
     const LOFI_CHORDS = [
         [261.63, 329.63, 392.0, 493.88], // Cmaj7
         [220.0, 261.63, 329.63, 392.0],  // Am7
@@ -343,32 +860,58 @@
         [196.0, 246.94, 293.66, 349.23]  // G7
     ];
 
+    const GROOVE_CHORDS = [
+        [349.23, 440.0, 523.25, 659.25], // Fmaj7
+        [329.63, 392.0, 493.88, 587.33], // Em7
+        [293.66, 349.23, 440.0, 523.25], // Dm7
+        [261.63, 329.63, 392.0, 493.88]  // Cmaj7
+    ];
+
+    function stopLofi() {
+        lofiTrack = 0;
+        clearInterval(lofiTimerId);
+        lofiTimerId = null;
+        elPropLofi.classList.remove("playing");
+        elLofiStatus.textContent = "LO-FI OFF";
+    }
+
     function toggleLofi() {
         if (!state.upgrades.lofi) return;
-        lofiPlaying = !lofiPlaying;
-        elPropLofi.classList.toggle("playing", lofiPlaying);
-        elLofiStatus.textContent = lofiPlaying ? "LO-FI ON" : "LO-FI OFF";
-        if (lofiPlaying) {
-            if (!state.sound) {
-                state.sound = true;
-                updateSoundButton();
-                saveState();
-            }
-            playLofiChord();
-            lofiTimerId = setInterval(playLofiChord, 2400);
-        } else {
-            clearInterval(lofiTimerId);
-            lofiTimerId = null;
+        const maxTracks = state.upgrades.vinyls ? 2 : 1;
+        lofiTrack = (lofiTrack + 1) % (maxTracks + 1);
+        clearInterval(lofiTimerId);
+        lofiTimerId = null;
+
+        if (lofiTrack === 0) {
+            stopLofi();
+            return;
         }
+
+        if (!state.sound) {
+            state.sound = true;
+            updateSoundButton();
+            saveState();
+        }
+        elPropLofi.classList.add("playing");
+        elLofiStatus.textContent = lofiTrack === 1 ? "LO-FI CHILL" : "JAZZ GROOVE";
+        playLofiChord();
+        lofiTimerId = setInterval(playLofiChord, lofiTrack === 1 ? 2400 : 1650);
     }
 
     function playLofiChord() {
-        if (!state.sound || !lofiPlaying) return;
-        const chord = LOFI_CHORDS[lofiStep % LOFI_CHORDS.length];
+        if (!state.sound || lofiTrack === 0) return;
+        const bank = lofiTrack === 1 ? LOFI_CHORDS : GROOVE_CHORDS;
+        const chord = bank[lofiStep % bank.length];
         lofiStep++;
         chord.forEach((freq, idx) => {
-            playTone(freq * 0.5, 2.2, "sine", 0.022, idx * 0.04);
+            const mult = lofiTrack === 1 ? 0.5 : 0.65;
+            const dur = lofiTrack === 1 ? 2.2 : 1.4;
+            playTone(freq * mult, dur, lofiTrack === 1 ? "sine" : "triangle", 0.02, idx * 0.05);
         });
+        if (lofiTrack === 2) {
+            playTone(110, 0.14, "sine", 0.04, 0);
+            playTone(130.8, 0.12, "sine", 0.03, 0.8);
+        }
     }
 
     // --- Drink Naming ---
@@ -410,6 +953,39 @@
             ? '<path d="M47 55 Q53 52 59 55" fill="none" stroke="#2b1d16" stroke-width="2.2" stroke-linecap="round"/>'
             : '<path d="M46 53 Q53 58 60 53" fill="none" stroke="#2b1d16" stroke-width="2.2" stroke-linecap="round"/>';
 
+        if (reg.isGhost) {
+            return `
+            <svg viewBox="0 0 106 86" aria-hidden="true">
+                <path d="M27 84 Q27 22 53 20 Q79 22 79 84 Q72 76 66 84 Q59 76 53 84 Q47 76 40 84 Q34 76 27 84 Z"
+                      fill="rgba(232, 248, 255, 0.92)" stroke="#5b7c8f" stroke-width="2.2"/>
+                <circle cx="44" cy="43" r="3" fill="#2b3d4a"/>
+                <circle cx="62" cy="43" r="3" fill="#2b3d4a"/>
+                <ellipse cx="37" cy="49" rx="3.8" ry="2.2" fill="rgba(130, 195, 235, 0.55)"/>
+                <ellipse cx="69" cy="49" rx="3.8" ry="2.2" fill="rgba(130, 195, 235, 0.55)"/>
+                ${mouth}
+            </svg>`;
+        }
+
+        const backHair = reg.hairStyle === "bald"
+            ? ""
+            : reg.hairStyle === "curly"
+            ? `<circle cx="33" cy="36" r="11" fill="${reg.hair}" stroke="#2b1d16" stroke-width="1.8"/>
+               <circle cx="73" cy="36" r="11" fill="${reg.hair}" stroke="#2b1d16" stroke-width="1.8"/>
+               <circle cx="41" cy="23" r="11" fill="${reg.hair}" stroke="#2b1d16" stroke-width="1.8"/>
+               <circle cx="65" cy="23" r="11" fill="${reg.hair}" stroke="#2b1d16" stroke-width="1.8"/>
+               <circle cx="53" cy="20" r="11" fill="${reg.hair}" stroke="#2b1d16" stroke-width="1.8"/>`
+            : reg.hairStyle === "long"
+            ? `<rect x="27" y="20" width="52" height="52" rx="22" fill="${reg.hair}" stroke="#2b1d16" stroke-width="2"/>`
+            : reg.hairStyle === "bob"
+            ? `<path d="M27 42 Q28 16 53 16 Q78 16 79 42 L77 59 Q65 62 53 60 Q41 62 29 59 Z" fill="${reg.hair}" stroke="#2b1d16" stroke-width="2"/>`
+            : reg.hairStyle === "mohawk"
+            ? `<path d="M47 26 L50 6 L56 6 L59 26 Z" fill="${reg.hair}" stroke="#2b1d16" stroke-width="2"/>`
+            : `<circle cx="53" cy="39" r="24" fill="${reg.hair}" stroke="#2b1d16" stroke-width="2"/>`;
+
+        const bangs = reg.hairStyle === "bald" || reg.hairStyle === "mohawk"
+            ? ""
+            : `<path d="M33 38 Q42 24 53 26 Q66 24 73 38 Q63 31 53 33 Q42 31 33 38 Z" fill="${reg.hair}"/>`;
+
         const acc = reg.accessory === "beanie"
             ? `<path d="M30 32 Q53 8 76 32 Z" fill="#c85a3a" stroke="#2b1d16" stroke-width="2"/>
                <rect x="28" y="28" width="50" height="7" rx="3.5" fill="#a8472b" stroke="#2b1d16" stroke-width="2"/>`
@@ -422,12 +998,47 @@
             ? `<path d="M29 42 Q29 14 53 14 Q77 14 77 42" fill="none" stroke="#2b1d16" stroke-width="4"/>
                <rect x="25" y="36" width="7" height="14" rx="3.5" fill="#d99b38" stroke="#2b1d16" stroke-width="1.8"/>
                <rect x="74" y="36" width="7" height="14" rx="3.5" fill="#d99b38" stroke="#2b1d16" stroke-width="1.8"/>`
+            : reg.accessory === "beret"
+            ? `<ellipse cx="51" cy="23" rx="23" ry="9" fill="#7d2e46" stroke="#2b1d16" stroke-width="2" transform="rotate(-8 51 23)"/>
+               <line x1="51" y1="14" x2="53" y2="10" stroke="#2b1d16" stroke-width="2.2" stroke-linecap="round"/>`
+            : reg.accessory === "bandana"
+            ? `<path d="M33 33 Q53 26 73 33 L72 26 Q53 20 34 26 Z" fill="#d45d48" stroke="#2b1d16" stroke-width="1.8"/>`
+            : reg.accessory === "chef"
+            ? `<path d="M34 28 Q30 14 42 15 Q48 6 58 15 Q72 13 70 28 Z" fill="#ffffff" stroke="#2b1d16" stroke-width="2"/>
+               <rect x="34" y="25" width="38" height="6" rx="2" fill="#f5efe6" stroke="#2b1d16" stroke-width="1.8"/>`
+            : reg.accessory === "bucketHat"
+            ? `<path d="M35 28 L39 14 L67 14 L71 28 Z" fill="#c7a56b" stroke="#2b1d16" stroke-width="2"/>
+               <path d="M26 30 Q53 23 80 30 Q53 33 26 30 Z" fill="#b38e52" stroke="#2b1d16" stroke-width="2"/>`
+            : reg.accessory === "visor"
+            ? `<path d="M32 32 Q53 26 74 32 L78 36 Q53 31 28 36 Z" fill="#e04f82" stroke="#2b1d16" stroke-width="2"/>`
+            : reg.accessory === "wizard"
+            ? `<polygon points="34,28 54,2 72,28" fill="#3e265c" stroke="#2b1d16" stroke-width="2"/>
+               <ellipse cx="53" cy="28" rx="27" ry="5" fill="#4f3273" stroke="#2b1d16" stroke-width="2"/>
+               <circle cx="53" cy="18" r="2.2" fill="#f7d560"/>`
+            : reg.accessory === "flower"
+            ? `<circle cx="71" cy="28" r="5" fill="#f7d560" stroke="#2b1d16" stroke-width="1.5"/>
+               <circle cx="71" cy="28" r="2" fill="#c85a3a"/>`
             : "";
 
-        const glasses = reg.accessory === "glasses"
+        const scarf = reg.accessory === "scarf"
+            ? `<rect x="38" y="60" width="30" height="9" rx="4.5" fill="#c85a3a" stroke="#2b1d16" stroke-width="1.8"/>
+               <rect x="57" y="66" width="8" height="14" rx="3" fill="#b0482b" stroke="#2b1d16" stroke-width="1.8"/>`
+            : "";
+
+        const eyewear = reg.accessory === "glasses" || reg.glassesExtra
             ? `<circle cx="44" cy="43" r="6" fill="rgba(255,255,255,0.28)" stroke="#2b1d16" stroke-width="2"/>
                <circle cx="62" cy="43" r="6" fill="rgba(255,255,255,0.28)" stroke="#2b1d16" stroke-width="2"/>
                <line x1="50" y1="43" x2="56" y2="43" stroke="#2b1d16" stroke-width="2"/>`
+            : reg.accessory === "sunglasses"
+            ? `<rect x="37" y="38" width="13" height="9" rx="3" fill="#232024" stroke="#2b1d16" stroke-width="1.8"/>
+               <rect x="56" y="38" width="13" height="9" rx="3" fill="#232024" stroke="#2b1d16" stroke-width="1.8"/>
+               <line x1="50" y1="42" x2="56" y2="42" stroke="#2b1d16" stroke-width="2"/>`
+            : "";
+
+        const facialHair = reg.facialHair === "beard"
+            ? `<path d="M35 48 Q38 65 53 65 Q68 65 71 48 Q62 54 53 53 Q44 54 35 48 Z" fill="${reg.hair}" opacity="0.9"/>`
+            : reg.facialHair === "mustache"
+            ? `<path d="M44 51 Q49 48 53 51 Q57 48 62 51 Q57 54 53 52 Q49 54 44 51 Z" fill="${reg.hair}"/>`
             : "";
 
         return `
@@ -436,12 +1047,13 @@
             <path d="M18 86 Q22 64 53 64 Q84 64 88 86 Z" fill="${reg.shirt}" stroke="#2b1d16" stroke-width="2.2"/>
             <!-- Neck -->
             <rect x="47" y="56" width="12" height="12" rx="4" fill="${reg.skin}"/>
+            ${scarf}
             <!-- Back hair -->
-            <circle cx="53" cy="39" r="24" fill="${reg.hair}" stroke="#2b1d16" stroke-width="2"/>
+            ${backHair}
             <!-- Head -->
             <circle cx="53" cy="43" r="20" fill="${reg.skin}" stroke="#2b1d16" stroke-width="2.2"/>
             <!-- Hair bangs -->
-            <path d="M33 38 Q42 24 53 26 Q66 24 73 38 Q63 31 53 33 Q42 31 33 38 Z" fill="${reg.hair}"/>
+            ${bangs}
             ${acc}
             <!-- Eyes -->
             <circle cx="44" cy="43" r="2.6" fill="#2b1d16"/>
@@ -449,7 +1061,8 @@
             <!-- Cheeks -->
             <ellipse cx="38" cy="49" rx="3.5" ry="2" fill="rgba(225, 110, 95, 0.45)"/>
             <ellipse cx="68" cy="49" rx="3.5" ry="2" fill="rgba(225, 110, 95, 0.45)"/>
-            ${glasses}
+            ${facialHair}
+            ${eyewear}
             ${mouth}
         </svg>`;
     }
@@ -556,10 +1169,15 @@
     }
 
     function spawnCustomer() {
-        const candidates = REGULARS.filter(r => !currentRegular || r.name !== currentRegular.name);
+        const pool = REGULARS.filter(r => !r.galleryOnly || state.upgrades.gallery);
+        const fresh = pool.filter(r => !recentRegulars.includes(r.name));
+        const candidates = fresh.length > 0 ? fresh : pool.filter(r => !currentRegular || r.name !== currentRegular.name);
         currentRegular = pickRandom(candidates);
+        recentRegulars.push(currentRegular.name);
+        if (recentRegulars.length > 6) recentRegulars.shift();
         currentOrder = generateOrder();
 
+        elSpeechBubble.classList.remove("wrong");
         elCustomerWrap.classList.add("entering");
         elCustomerName.textContent = currentRegular.name;
         const drinkName = describeDrink(currentOrder);
@@ -576,13 +1194,15 @@
         });
     }
 
-    function renderOrderTags() {
+    function renderOrderTags(showMisses = false) {
         if (!currentOrder) return;
         const keys = ["temp", "base", "milk", "finish"];
         elOrderTags.innerHTML = keys.map(k => {
             const val = currentOrder[k];
             const matched = cup[k] === val;
-            return `<span class="order-tag ${matched ? "matched" : ""}">${LABELS[k][val]}</span>`;
+            const cls = matched ? "matched" : (showMisses ? "missed" : "");
+            const mark = showMisses ? (matched ? "✓ " : "✕ ") : "";
+            return `<span class="order-tag ${cls}">${mark}${LABELS[k][val]}</span>`;
         }).join("");
     }
 
@@ -619,7 +1239,24 @@
         el.className = `float-toast ${kind}`;
         el.textContent = text;
         elFloating.appendChild(el);
-        setTimeout(() => el.remove(), 1300);
+        setTimeout(() => el.remove(), kind === "okay" ? 2450 : 1350);
+    }
+
+    function advanceCustomerNow() {
+        if (!canSkipTransition) return;
+        canSkipTransition = false;
+        clearTransitions();
+        elCustomerWrap.classList.add("leaving");
+        const t2 = setTimeout(() => {
+            elCustomerWrap.classList.remove("leaving");
+            resetCup(true);
+            locked = false;
+            if (elRushModal.classList.contains("hidden")) {
+                spawnCustomer();
+                sfxBell();
+            }
+        }, rushActive ? 140 : 220);
+        transitionTimers.push(t2);
     }
 
     function serveDrink() {
@@ -638,9 +1275,17 @@
         if (isPerfect) {
             state.streak++;
             tip = 4;
+            if (state.upgrades.chalkArt && state.streak >= 2) tip += 1;
+            if (state.upgrades.fairyLights && state.ambience !== "morning") tip += 1;
             if (state.upgrades.goldMachine) tip += 1;
             if (state.upgrades.pastry && state.streak >= 3) tip += 2;
-            if (state.streak > 0 && state.streak % 5 === 0) tip += 2;
+            if (state.upgrades.singleOrigin) tip += 2;
+            if (state.upgrades.neonSign) tip += 2;
+            if (state.streak > 0 && state.streak % 5 === 0) {
+                let milestone = state.upgrades.bigJar ? 5 : 2;
+                if (state.upgrades.legend) milestone *= 2;
+                tip += milestone;
+            }
 
             sfxServeGood();
             elCustomerAvatar.innerHTML = renderAvatarSVG(currentRegular, "ecstatic");
@@ -649,19 +1294,31 @@
             if (rushActive) rushPerfect++;
         } else {
             state.streak = 0;
-            tip = Math.max(1, matches);
+            tip = matches;
             sfxServeOkay();
+            elSpeechBubble.classList.add("wrong");
+            renderOrderTags(true);
             elCustomerAvatar.innerHTML = renderAvatarSVG(currentRegular, "confused");
+            const zeroLines = [
+                "Zero for four?! Respectfully, no tip on this one.",
+                "Impressive—you somehow missed every single ingredient!",
+                "Did you hand me someone else's entire drink?",
+                "Not a single match! Pure chaos barista energy."
+            ];
             const funnyLines = [
                 "Not quite what I ordered, but honestly? I'm into it.",
                 "Surprise remix! Bold choice, barista.",
-                "Close enough—caffeine is caffeine!"
+                "Close enough—caffeine is caffeine!",
+                "Wait… did you just freestyle my order?",
+                "Ooh, plot twist in a cup. Still drinking it!"
             ];
-            elOrderText.textContent = `“${pickRandom(funnyLines)}”`;
-            showFloatToast(`+$${tip} · ${matches}/4 match`, "okay");
+            elOrderText.textContent = `“${pickRandom(matches === 0 ? zeroLines : funnyLines)}”`;
+            const tipText = tip > 0 ? `+$${tip}` : "$0";
+            showFloatToast(`${tipText} · ${matches}/4 match`, "okay");
         }
 
         state.tips += tip;
+        state.totalTips = (state.totalTips || 0) + tip;
         state.served += 1;
         if (rushActive) {
             rushServed += 1;
@@ -670,19 +1327,12 @@
         saveState();
         updateHUD();
 
-        const pauseMs = rushActive ? 420 : 1050;
+        canSkipTransition = true;
+        const pauseMs = rushActive
+            ? (isPerfect ? 420 : 950)
+            : (isPerfect ? 1200 : 2700);
         const t1 = setTimeout(() => {
-            elCustomerWrap.classList.add("leaving");
-            const t2 = setTimeout(() => {
-                elCustomerWrap.classList.remove("leaving");
-                resetCup(true);
-                locked = false;
-                if (elRushModal.classList.contains("hidden")) {
-                    spawnCustomer();
-                    sfxBell();
-                }
-            }, rushActive ? 140 : 250);
-            transitionTimers.push(t2);
+            advanceCustomerNow();
         }, pauseMs);
         transitionTimers.push(t1);
     }
@@ -755,6 +1405,10 @@
 
     // --- Shop Upgrades ---
     function renderShop() {
+        const ownedCount = UPGRADES.filter(u => state.upgrades[u.id]).length;
+        elShopBalance.textContent = `$${state.tips}`;
+        elShopCount.textContent = `${ownedCount} / ${UPGRADES.length} unlocked`;
+
         elUpgradeList.innerHTML = UPGRADES.map(u => {
             const owned = Boolean(state.upgrades[u.id]);
             const canAfford = state.tips >= u.cost;
@@ -797,6 +1451,16 @@
         elPropLofi.classList.toggle("hidden", !state.upgrades.lofi);
         elPropPastry.classList.toggle("hidden", !state.upgrades.pastry);
         elPropMachine.classList.toggle("gold", Boolean(state.upgrades.goldMachine));
+        elPropLights.classList.toggle("hidden", !state.upgrades.fairyLights);
+        elPropDog.classList.toggle("hidden", !state.upgrades.dog);
+        elPropNeon.classList.toggle("hidden", !state.upgrades.neonSign);
+        elPropGalleryL.classList.toggle("hidden", !state.upgrades.gallery);
+        elPropGalleryR.classList.toggle("hidden", !state.upgrades.gallery);
+        elPropLegend.classList.toggle("hidden", !state.upgrades.legend);
+        elPropChalkboard.classList.toggle("fancy", Boolean(state.upgrades.chalkArt));
+        elPropVinyls.classList.toggle("hidden", !state.upgrades.vinyls);
+        elPropBeans.classList.toggle("hidden", !state.upgrades.singleOrigin);
+        elTipJar.classList.toggle("upgraded", Boolean(state.upgrades.bigJar));
     }
 
     // --- HUD & Ambience ---
@@ -804,9 +1468,17 @@
         elTips.textContent = `$${state.tips}`;
         elServed.textContent = state.served;
         elStreak.textContent = `${state.streak}🔥`;
-        elChalkBest.textContent = state.bestRush > 0 ? `Best Rush: ${state.bestRush} cups` : "Best Rush: —";
+        if (state.upgrades.chalkArt) {
+            const lifetime = Math.max(state.totalTips || 0, state.tips);
+            elChalkBest.textContent = state.bestRush > 0
+                ? `Best Rush: ${state.bestRush} · Total $${lifetime}`
+                : `Lifetime Tips: $${lifetime}`;
+        } else {
+            elChalkBest.textContent = state.bestRush > 0 ? `Best Rush: ${state.bestRush} cups` : "Best Rush: —";
+        }
 
-        const fillPct = Math.min(88, Math.round((state.tips / 60) * 88));
+        const cap = state.upgrades.bigJar ? 200 : 60;
+        const fillPct = Math.min(88, Math.round((state.tips / cap) * 88));
         elJarCoins.style.height = `${fillPct}%`;
 
         const canBuySomething = UPGRADES.some(u => !state.upgrades[u.id] && state.tips >= u.cost);
@@ -884,20 +1556,50 @@
 
     elBtnSound.addEventListener("click", () => {
         state.sound = !state.sound;
-        if (!state.sound && lofiPlaying) toggleLofi();
+        if (!state.sound && lofiTrack > 0) stopLofi();
         saveState();
         updateSoundButton();
     });
 
     elPropCat.addEventListener("click", () => {
         sfxPurr();
-        const purrs = ["Purrrr~ 🧡", "Bean loves you! 🐾", "Mrrp! ☕"];
-        showFloatToast(pickRandom(purrs), "good");
+        const now = Date.now();
+        if (now - lastPetBonusAt > 12000) {
+            lastPetBonusAt = now;
+            state.tips += 1;
+            state.totalTips = (state.totalTips || 0) + 1;
+            saveState();
+            updateHUD();
+            showFloatToast("Purrrr~ +$1 lucky tip! 🧡", "good");
+        } else {
+            const purrs = ["Purrrr~ 🧡", "Bean loves you! 🐾", "Mrrp! ☕"];
+            showFloatToast(pickRandom(purrs), "good");
+        }
+    });
+
+    elPropDog.addEventListener("click", () => {
+        sfxBark();
+        const now = Date.now();
+        if (now - lastDogBonusAt > 15000) {
+            lastDogBonusAt = now;
+            state.tips += 2;
+            state.totalTips = (state.totalTips || 0) + 2;
+            saveState();
+            updateHUD();
+            showFloatToast("Woof! +$2 good-boy tip! 🐕", "good");
+        } else {
+            const barks = ["Arf! 🐕", "Tail wags furiously! 💛", "Biscuit approves! 🐾"];
+            showFloatToast(pickRandom(barks), "good");
+        }
+    });
+
+    elSpeechBubble.addEventListener("click", () => {
+        if (canSkipTransition) advanceCustomerNow();
     });
 
     elPropLofi.addEventListener("click", toggleLofi);
 
-    // Keyboard shortcuts: Enter to serve, Escape to close modal or rinse cup
+    // Keyboard shortcuts: Enter to serve (or skip feedback), Escape to close modal or rinse cup
     document.addEventListener("keydown", e => {
         if (e.key === "Escape") {
             if (!elShopModal.classList.contains("hidden")) {
@@ -913,8 +1615,12 @@
             const anyModalOpen = !elShopModal.classList.contains("hidden")
                 || !elPosterModal.classList.contains("hidden")
                 || !elRushModal.classList.contains("hidden");
-            if (!anyModalOpen && !elBtnServe.disabled) {
-                serveDrink();
+            if (!anyModalOpen) {
+                if (canSkipTransition) {
+                    advanceCustomerNow();
+                } else if (!elBtnServe.disabled) {
+                    serveDrink();
+                }
             }
         }
     });

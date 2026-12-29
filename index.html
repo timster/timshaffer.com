@@ -56,30 +56,90 @@
         <main class="cafe-wrapper">
             <!-- Café Scene -->
             <section class="cafe-scene" aria-label="Coffee Shop Counter">
+                <!-- Fairy Lights (unlockable) -->
+                <div class="fairy-lights hidden" id="prop-lights" aria-hidden="true">
+                    <svg viewBox="0 0 900 36" preserveAspectRatio="none">
+                        <path d="M0,4 Q150,30 300,10 T600,14 T900,6" fill="none" stroke="#4a382c" stroke-width="2"/>
+                        <circle class="bulb" cx="60" cy="14" r="4.5"/>
+                        <circle class="bulb" cx="140" cy="20" r="4.5"/>
+                        <circle class="bulb" cx="225" cy="17" r="4.5"/>
+                        <circle class="bulb" cx="315" cy="11" r="4.5"/>
+                        <circle class="bulb" cx="410" cy="22" r="4.5"/>
+                        <circle class="bulb" cx="505" cy="21" r="4.5"/>
+                        <circle class="bulb" cx="600" cy="14" r="4.5"/>
+                        <circle class="bulb" cx="695" cy="22" r="4.5"/>
+                        <circle class="bulb" cx="790" cy="19" r="4.5"/>
+                        <circle class="bulb" cx="855" cy="11" r="4.5"/>
+                    </svg>
+                </div>
+
                 <div class="cafe-wall">
-                    <!-- Café Window -->
-                    <div class="window-frame" id="window-frame" aria-hidden="true">
-                        <div class="window-sky">
-                            <div class="sky-orb"></div>
-                            <div class="rain-layer"></div>
-                            <div class="stars-layer"></div>
-                            <div class="city-silhouette"></div>
+                    <!-- Café Window + Neon + Patio Pup -->
+                    <div class="wall-left">
+                        <div class="window-frame" id="window-frame">
+                            <div class="window-sky">
+                                <div class="sky-orb"></div>
+                                <div class="rain-layer"></div>
+                                <div class="stars-layer"></div>
+                                <div class="city-silhouette"></div>
+                            </div>
+                            <div class="window-mullion-v"></div>
+                            <div class="window-mullion-h"></div>
+                            <button class="prop-dog hidden" id="prop-dog" title="Say hi to Biscuit the patio pup!">
+                                <svg viewBox="0 0 60 44" aria-label="Biscuit the patio pup">
+                                    <ellipse cx="14" cy="24" rx="7" ry="11" fill="#c78a42" transform="rotate(14 14 24)"/>
+                                    <ellipse cx="46" cy="24" rx="7" ry="11" fill="#c78a42" transform="rotate(-14 46 24)"/>
+                                    <circle cx="30" cy="24" r="16" fill="#e5ae63" stroke="#3c2718" stroke-width="2"/>
+                                    <circle cx="24" cy="21" r="2.3" fill="#2b1d16"/>
+                                    <circle cx="36" cy="21" r="2.3" fill="#2b1d16"/>
+                                    <ellipse cx="30" cy="27" rx="4.2" ry="3" fill="#2b1d16"/>
+                                    <path d="M26 31 Q30 35 34 31" fill="none" stroke="#2b1d16" stroke-width="1.8" stroke-linecap="round"/>
+                                    <ellipse cx="30" cy="34" rx="2.5" ry="3.2" fill="#e06d7a"/>
+                                </svg>
+                            </button>
                         </div>
-                        <div class="window-mullion-v"></div>
-                        <div class="window-mullion-h"></div>
+                        <div class="neon-sign hidden" id="prop-neon" aria-hidden="true">COFFEE</div>
                     </div>
 
-                    <!-- Framed original sign photo -->
-                    <button class="wall-poster" id="btn-poster" title="Click to inspect the sign">
-                        <img src="build.webp" width="1600" height="1519" alt="A wooden sign nailed to a utility pole reading: I JUST WANT TO DRINK COFFEE, CREATE STUFF &amp; FIGHT HATE.">
-                    </button>
+                    <!-- Framed original sign photo + Gallery + Legend Crown -->
+                    <div class="wall-center">
+                        <div class="mini-art mini-art-left hidden" id="prop-gallery-l" aria-hidden="true">
+                            <div class="art-sun"></div>
+                            <div class="art-hill"></div>
+                        </div>
 
-                    <!-- Chalkboard Menu -->
-                    <div class="chalkboard" aria-label="Daily Specials Chalkboard">
-                        <div class="chalk-title">TODAY'S BOARD</div>
-                        <div class="chalk-line">Espresso · Drip · Matcha</div>
-                        <div class="chalk-line">Oat Milk Always Free</div>
-                        <div class="chalk-sub" id="chalk-highscore">Best Rush: —</div>
+                        <div class="poster-wrap">
+                            <div class="legend-crown hidden" id="prop-legend" aria-hidden="true">👑</div>
+                            <button class="wall-poster" id="btn-poster" title="Click to inspect the sign">
+                                <img src="build.webp" width="1600" height="1519" alt="A wooden sign nailed to a utility pole reading: I JUST WANT TO DRINK COFFEE, CREATE STUFF &amp; FIGHT HATE.">
+                            </button>
+                        </div>
+
+                        <div class="mini-art mini-art-right hidden" id="prop-gallery-r" aria-hidden="true">
+                            <div class="art-cup">☕</div>
+                        </div>
+                    </div>
+
+                    <!-- Chalkboard + Vinyl Shelf + Single-Origin Bags -->
+                    <div class="wall-right">
+                        <div class="chalkboard" id="prop-chalkboard" aria-label="Daily Specials Chalkboard">
+                            <div class="chalk-title" id="chalk-title">TODAY'S BOARD</div>
+                            <div class="chalk-line">Espresso · Drip · Matcha</div>
+                            <div class="chalk-line">Oat Milk Always Free</div>
+                            <div class="chalk-sub" id="chalk-highscore">Best Rush: —</div>
+                        </div>
+
+                        <div class="wall-shelves">
+                            <div class="vinyl-shelf hidden" id="prop-vinyls" title="Indie Vinyl Collection">
+                                <span class="vinyl v1"></span>
+                                <span class="vinyl v2"></span>
+                                <span class="vinyl v3"></span>
+                            </div>
+                            <div class="bean-shelf hidden" id="prop-beans" title="Single-Origin Coffee Beans">
+                                <span class="bean-bag b1">ET</span>
+                                <span class="bean-bag b2">CO</span>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
@@ -235,9 +295,15 @@
         <div class="modal-card">
             <div class="modal-header">
                 <h2 id="shop-title">✨ Café Upgrades</h2>
-                <button class="close-btn" id="btn-close-shop" aria-label="Close shop">✕</button>
+                <div class="shop-header-right">
+                    <span class="shop-balance" id="shop-balance">$0</span>
+                    <button class="close-btn" id="btn-close-shop" aria-label="Close shop">✕</button>
+                </div>
             </div>
-            <p class="modal-sub">Spend your hard-earned tips to cozy up the shop.</p>
+            <div class="shop-progress-row">
+                <p class="modal-sub">Spend your hard-earned tips to cozy up the shop.</p>
+                <span class="shop-count" id="shop-count">0 / 14</span>
+            </div>
             <div class="upgrade-list" id="upgrade-list"></div>
         </div>
     </div>
