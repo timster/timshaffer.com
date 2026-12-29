@@ -4,24 +4,264 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script data-goatcounter="https://timshaffer.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-    <meta name="description" content="Personal website of Tim Shaffer.">
-    <meta property="og:title" content="timshaffer.com">
-    <meta property="og:description" content="Personal website of Tim Shaffer.">
+    <meta name="description" content="Tim's Coffee Corner — an interactive neighborhood coffee shop on timshaffer.com.">
+    <meta property="og:title" content="timshaffer.com — Tim's Coffee Corner">
+    <meta property="og:description" content="Drink coffee, create stuff & fight hate. Pull a shot and serve the neighborhood regulars.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://timshaffer.com/">
     <meta property="og:image" content="https://timshaffer.com/build.webp">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>☕</text></svg>">
-    <title>timshaffer.com</title>
-    <style>
-        body { margin: 0; }
-        div { margin: 0 auto; padding: 1rem; text-align: center; }
-        img { display: block; margin: 0 auto; max-width: 800px; width: 100%; height: auto; }
-    </style>
+    <title>timshaffer.com — Coffee Corner</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <div>
-        <img src="build.webp" width="1600" height="1519" alt="A wooden sign nailed to a utility pole reading: I JUST WANT TO DRINK COFFEE, CREATE STUFF &amp; FIGHT HATE.">
+<body data-ambience="morning">
+    <div class="app">
+        <header class="topbar">
+            <div class="brand">
+                <span class="brand-cup" aria-hidden="true">☕</span>
+                <div>
+                    <h1>timshaffer.com</h1>
+                    <p class="tagline">drink coffee · create stuff · fight hate</p>
+                </div>
+            </div>
+
+            <div class="hud">
+                <div class="stat-pill" title="Tips earned">
+                    <span class="stat-label">Tips</span>
+                    <span class="stat-value" id="tips-val">$0</span>
+                </div>
+                <div class="stat-pill" title="Drinks served">
+                    <span class="stat-label">Served</span>
+                    <span class="stat-value" id="served-val">0</span>
+                </div>
+                <div class="stat-pill" title="Current perfect streak">
+                    <span class="stat-label">Streak</span>
+                    <span class="stat-value" id="streak-val">0🔥</span>
+                </div>
+                <div class="stat-pill timer-pill hidden" id="timer-pill" title="Rush Hour time left">
+                    <span class="stat-label">Time</span>
+                    <span class="stat-value" id="timer-val">60s</span>
+                </div>
+            </div>
+
+            <div class="top-actions">
+                <button class="icon-btn" id="btn-ambience" title="Switch café lighting & weather">☀️ Morning</button>
+                <button class="icon-btn" id="btn-rush" title="Start 60-second Morning Rush">⚡ Rush</button>
+                <button class="icon-btn" id="btn-shop" title="Café Upgrades">✨ Shop <span class="badge hidden" id="shop-badge">!</span></button>
+                <button class="icon-btn" id="btn-sound" title="Toggle café sound effects" aria-pressed="true">🔊</button>
+            </div>
+        </header>
+
+        <main class="cafe-wrapper">
+            <!-- Café Scene -->
+            <section class="cafe-scene" aria-label="Coffee Shop Counter">
+                <div class="cafe-wall">
+                    <!-- Café Window -->
+                    <div class="window-frame" id="window-frame" aria-hidden="true">
+                        <div class="window-sky">
+                            <div class="sky-orb"></div>
+                            <div class="rain-layer"></div>
+                            <div class="stars-layer"></div>
+                            <div class="city-silhouette"></div>
+                        </div>
+                        <div class="window-mullion-v"></div>
+                        <div class="window-mullion-h"></div>
+                    </div>
+
+                    <!-- Framed original sign photo -->
+                    <button class="wall-poster" id="btn-poster" title="Click to inspect the sign">
+                        <img src="build.webp" width="1600" height="1519" alt="A wooden sign nailed to a utility pole reading: I JUST WANT TO DRINK COFFEE, CREATE STUFF &amp; FIGHT HATE.">
+                    </button>
+
+                    <!-- Chalkboard Menu -->
+                    <div class="chalkboard" aria-label="Daily Specials Chalkboard">
+                        <div class="chalk-title">TODAY'S BOARD</div>
+                        <div class="chalk-line">Espresso · Drip · Matcha</div>
+                        <div class="chalk-line">Oat Milk Always Free</div>
+                        <div class="chalk-sub" id="chalk-highscore">Best Rush: —</div>
+                    </div>
+                </div>
+
+                <!-- Customer Area -->
+                <div class="customer-stage">
+                    <div class="customer-wrap" id="customer-wrap">
+                        <div class="speech-bubble" id="speech-bubble" role="status" aria-live="polite">
+                            <div class="customer-name" id="customer-name">Loading regular...</div>
+                            <div class="order-text" id="order-text"></div>
+                            <div class="order-tags" id="order-tags"></div>
+                        </div>
+                        <div class="customer-avatar" id="customer-avatar" aria-hidden="true"></div>
+                    </div>
+                    <div class="floating-layer" id="floating-layer" aria-hidden="true"></div>
+                </div>
+
+                <!-- Wooden Counter -->
+                <div class="counter-top">
+                    <!-- Left counter props (unlockable) -->
+                    <div class="counter-props-left">
+                        <div class="prop espresso-machine" id="prop-machine" title="Espresso Machine">
+                            <div class="machine-top"></div>
+                            <div class="machine-body">
+                                <div class="machine-gauge"></div>
+                                <div class="machine-light"></div>
+                            </div>
+                            <div class="machine-group"></div>
+                            <div class="machine-drip"></div>
+                        </div>
+
+                        <button class="prop prop-cat hidden" id="prop-cat" title="Pet Bean the café cat">
+                            <svg viewBox="0 0 80 62" class="cat-svg" aria-label="Bean the café cat">
+                                <ellipse cx="40" cy="46" rx="26" ry="14" fill="#d98c4a"/>
+                                <path d="M58 44 Q74 38 70 24" fill="none" stroke="#d98c4a" stroke-width="6" stroke-linecap="round"/>
+                                <circle cx="24" cy="34" r="14" fill="#d98c4a"/>
+                                <polygon points="13,26 15,12 24,22" fill="#d98c4a"/>
+                                <polygon points="24,22 33,12 35,26" fill="#d98c4a"/>
+                                <polygon points="15,24 16,16 21,22" fill="#f3b7a0"/>
+                                <polygon points="27,22 32,16 33,24" fill="#f3b7a0"/>
+                                <path d="M17 34 Q20 37 22 34" fill="none" stroke="#2b1d16" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M26 34 Q29 37 31 34" fill="none" stroke="#2b1d16" stroke-width="2" stroke-linecap="round"/>
+                                <polygon points="23,37 25,37 24,39" fill="#2b1d16"/>
+                                <path d="M26 42 Q38 40 48 45" fill="none" stroke="#b56a2d" stroke-width="3" stroke-linecap="round"/>
+                                <path d="M34 36 Q44 35 53 40" fill="none" stroke="#b56a2d" stroke-width="3" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <!-- Center: Live Drink Builder Cup -->
+                    <div class="cup-stage">
+                        <div class="cup-label" id="cup-label">Empty Cup</div>
+                        <div class="cup-visual" id="cup-visual" aria-label="Current drink being prepared"></div>
+                    </div>
+
+                    <!-- Right counter props (unlockable) -->
+                    <div class="counter-props-right">
+                        <button class="prop prop-lofi hidden" id="prop-lofi" title="Toggle Lo-Fi Tape Deck">
+                            <div class="tape-deck">
+                                <div class="tape-window">
+                                    <span class="reel"></span>
+                                    <span class="reel"></span>
+                                </div>
+                                <div class="tape-label" id="lofi-status">LO-FI OFF</div>
+                            </div>
+                        </button>
+
+                        <div class="prop prop-pastry hidden" id="prop-pastry" title="Fresh Pastries (+tip bonus)">
+                            <div class="pastry-dome">
+                                <span class="pastry-item">🥐</span>
+                                <span class="pastry-item">🍩</span>
+                            </div>
+                            <div class="pastry-stand"></div>
+                        </div>
+
+                        <div class="prop prop-plant hidden" id="prop-plant" title="Potted Monstera">
+                            <div class="plant-leaves">🌿</div>
+                            <div class="plant-pot"></div>
+                        </div>
+
+                        <div class="tip-jar" id="tip-jar" title="Tip Jar">
+                            <div class="jar-lid"></div>
+                            <div class="jar-glass">
+                                <div class="jar-coins" id="jar-coins"></div>
+                                <span class="jar-tag">TIPS</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Barista Station Controls -->
+            <section class="station" aria-label="Drink Crafting Controls">
+                <div class="controls-grid">
+                    <div class="control-group" data-step="temp">
+                        <div class="group-header">
+                            <span class="group-num">1</span>
+                            <span class="group-title">Temp</span>
+                        </div>
+                        <div class="btn-row">
+                            <button class="craft-btn" data-key="temp" data-val="hot">🔥 Hot</button>
+                            <button class="craft-btn" data-key="temp" data-val="iced">🧊 Iced</button>
+                        </div>
+                    </div>
+
+                    <div class="control-group" data-step="base">
+                        <div class="group-header">
+                            <span class="group-num">2</span>
+                            <span class="group-title">Base</span>
+                        </div>
+                        <div class="btn-row">
+                            <button class="craft-btn" data-key="base" data-val="espresso">☕ Espresso</button>
+                            <button class="craft-btn" data-key="base" data-val="drip">🫖 Drip</button>
+                            <button class="craft-btn" data-key="base" data-val="matcha">🍵 Matcha</button>
+                        </div>
+                    </div>
+
+                    <div class="control-group" data-step="milk">
+                        <div class="group-header">
+                            <span class="group-num">3</span>
+                            <span class="group-title">Milk</span>
+                        </div>
+                        <div class="btn-row">
+                            <button class="craft-btn" data-key="milk" data-val="none">No Milk</button>
+                            <button class="craft-btn" data-key="milk" data-val="oat">🌾 Oat</button>
+                            <button class="craft-btn" data-key="milk" data-val="whole">🥛 Whole</button>
+                        </div>
+                    </div>
+
+                    <div class="control-group" data-step="finish">
+                        <div class="group-header">
+                            <span class="group-num">4</span>
+                            <span class="group-title">Finish</span>
+                        </div>
+                        <div class="btn-row">
+                            <button class="craft-btn" data-key="finish" data-val="plain">Plain</button>
+                            <button class="craft-btn" data-key="finish" data-val="vanilla">🌼 Vanilla</button>
+                            <button class="craft-btn" data-key="finish" data-val="cinnamon">✨ Cinnamon</button>
+                            <button class="craft-btn" data-key="finish" data-val="caramel">🍯 Caramel</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="action-bar">
+                    <button class="secondary-btn" id="btn-reset" title="Rinse cup (Esc)">↺ Rinse Cup</button>
+                    <button class="serve-btn" id="btn-serve" disabled title="Serve drink (Enter)">Serve Drink ☕</button>
+                </div>
+            </section>
+        </main>
     </div>
+
+    <!-- Shop Upgrades Modal -->
+    <div class="modal-backdrop hidden" id="shop-modal" role="dialog" aria-modal="true" aria-labelledby="shop-title">
+        <div class="modal-card">
+            <div class="modal-header">
+                <h2 id="shop-title">✨ Café Upgrades</h2>
+                <button class="close-btn" id="btn-close-shop" aria-label="Close shop">✕</button>
+            </div>
+            <p class="modal-sub">Spend your hard-earned tips to cozy up the shop.</p>
+            <div class="upgrade-list" id="upgrade-list"></div>
+        </div>
+    </div>
+
+    <!-- Sign Photo Lightbox Modal -->
+    <div class="modal-backdrop hidden" id="poster-modal" role="dialog" aria-modal="true" aria-label="Framed sign photo">
+        <div class="modal-card poster-card">
+            <button class="close-btn poster-close" id="btn-close-poster" aria-label="Close photo">✕</button>
+            <img src="build.webp" width="1600" height="1519" alt="A wooden sign nailed to a utility pole reading: I JUST WANT TO DRINK COFFEE, CREATE STUFF &amp; FIGHT HATE.">
+        </div>
+    </div>
+
+    <!-- Rush Hour Summary Modal -->
+    <div class="modal-backdrop hidden" id="rush-modal" role="dialog" aria-modal="true" aria-labelledby="rush-title">
+        <div class="modal-card rush-card">
+            <h2 id="rush-title">⚡ Morning Rush Complete!</h2>
+            <div class="rush-stats" id="rush-stats"></div>
+            <div class="rush-actions">
+                <button class="secondary-btn" id="btn-rush-cozy">Back to Cozy Mode</button>
+                <button class="serve-btn" id="btn-rush-again">Play Rush Again ⚡</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
 </body>
 </html>
